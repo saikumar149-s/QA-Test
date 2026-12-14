@@ -1,0 +1,46 @@
+# Node dependencies
+node_modules/
+
+# Playwright test output
+test-results/
+playwright-report/
+blob-report/
+coverage/
+tests/coverage-report
+reports/
+
+# Playwright browser downloads
+.local-browsers/
+.playwright/
+.firefox/
+
+# Temp & cache
+.cache/
+.tmp/
+.eslintcache
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.test
+.env*.local
+
+# OS / Editor files
+.DS_Store
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.swp
+*.pyc
+
+# Build artifacts
+dist/
+build/
+
+# Misc
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
